@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Lista de Canciones</title>
+</head>
+<body>
+    <h1>Canciones</h1>
+    <ul>
+        {% for cancion in canciones %}
+            <li>{{ cancion.titulo }} - {{ cancion.cantante.nombre }} ({{ cancion.duracion }} min)</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>

@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Lista de Cantantes</title>
+</head>
+<body>
+    <h1>Cantantes</h1>
+    <ul>
+        {% for cantante in cantantes %}
+            <li>{{ cantante.nombre }} ({{ cantante.nacionalidad }})</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
